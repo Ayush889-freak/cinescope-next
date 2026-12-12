@@ -1,0 +1,7 @@
+.cast-row{list-style:none;margin:0;padding:0 0 8px;display:flex;gap:16px;overflow-x:auto}
+.cast-row li{flex:0 0 112px}.cast-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;color:inherit;text-decoration:none}
+.cast-card:hover .cast-name,.cast-card:focus-visible .cast-name{color:var(--gold,#d9a441)}
+.cast-name{font-weight:500;line-height:1.25}
+.pf-photo{border-radius:50%;object-fit:cover;background:#1d1a17}
+.pf-fallback{display:grid;place-items:center;color:#a39a8c;font-size:32px;font-family:Georgia,serif}
+.pf-muted{color:var(--muted,#a39a8c);font-size:13px}
